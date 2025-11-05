@@ -1,5 +1,4 @@
-// ...existing code...
-# EduMatrix — personal content management / learning project
+# EduMatrix : personal content management / learning project
 
 A compact personal project implementing a learning platform built with Django, Django REST Framework and Channels. It demonstrates content models (courses, modules, content items), a small API, WebSocket chat per course, and simple admin/manage views.
 
